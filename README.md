@@ -95,3 +95,11 @@ redistribution is permitted under CC-BY-4.0.
 
 - API and enterprise inquiries: nicolas@builddata.ca
 - Bug reports: https://github.com/NicolasPrimeau/Nimbus (or via the contact link on pollutiondata.ca)
+
+## Mirror locations
+
+The same sample is published in three places — pick whichever you prefer:
+
+- **Hugging Face:** https://huggingface.co/datasets/nimbusdata/pollutiondata-canadian-emissions-sample
+- **Kaggle:** https://www.kaggle.com/datasets/niexon/pollutiondata-canadian-emissions-sample
+- **GitHub:** https://github.com/nimbusdata/pollutiondata-sample
